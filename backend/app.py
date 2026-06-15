@@ -111,4 +111,5 @@ def delete_database(db_name):
 
 
 if __name__ == "__main__":
+    #api runner
     app.run(host="0.0.0.0", port=5000, debug=True)
